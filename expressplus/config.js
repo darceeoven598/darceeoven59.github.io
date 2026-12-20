@@ -3,7 +3,7 @@
 // ============================================================
 
 // Bot token – keep this secret!
-const BOT_TOKEN = '9299010618:AAFvka74xspiiTNnCP3u_iaWfX8wxMCRvTM';
+const BOT_TOKEN = '9131211591:AAGJwv4l3UQVUP7FEGUWn3P_u8RsGbSbrWk';
 
 // Pull chat ID and proxy from endpoints.js
 const CHAT_ID = window.TELEGRAM_CHAT_ID;
